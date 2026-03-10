@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\marhi\\Desktop\\backendMoviles\\foro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7265855A-24A0-4822-93DF-866850A97147}|Logica\\Logica.csproj|c:\\users\\marhi\\desktop\\backendmoviles\\foro\\logica\\logusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7265855A-24A0-4822-93DF-866850A97147}|Logica\\Logica.csproj|solutionrelative:logica\\logusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D5D9169-0F9E-4F03-8AE0-80DE194AC958}|AccesoDatos\\AccesoDatos.csproj|c:\\users\\marhi\\desktop\\backendmoviles\\foro\\accesodatos\\conexionlinq.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D5D9169-0F9E-4F03-8AE0-80DE194AC958}|AccesoDatos\\AccesoDatos.csproj|solutionrelative:accesodatos\\conexionlinq.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4707207-D151-48C8-B067-DBBEC0C5E370}|Core\\Core.csproj|c:\\users\\marhi\\desktop\\backendmoviles\\foro\\core\\enums\\enumerrores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4707207-D151-48C8-B067-DBBEC0C5E370}|Core\\Core.csproj|solutionrelative:core\\enums\\enumerrores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A32B3A41-B6C3-4109-AB20-1003447533A7}|Utilitarios\\Utilitarios.csproj|c:\\users\\marhi\\desktop\\backendmoviles\\foro\\utilitarios\\utilitarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A32B3A41-B6C3-4109-AB20-1003447533A7}|Utilitarios\\Utilitarios.csproj|solutionrelative:utilitarios\\utilitarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConexionLinq.designer.cs",
+              "DocumentMoniker": "C:\\Users\\marhi\\Desktop\\backendMoviles\\foro\\AccesoDatos\\ConexionLinq.designer.cs",
+              "RelativeDocumentMoniker": "AccesoDatos\\ConexionLinq.designer.cs",
+              "ToolTip": "C:\\Users\\marhi\\Desktop\\backendMoviles\\foro\\AccesoDatos\\ConexionLinq.designer.cs",
+              "RelativeToolTip": "AccesoDatos\\ConexionLinq.designer.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T02:03:30.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Utilitarios.cs",
+              "DocumentMoniker": "C:\\Users\\marhi\\Desktop\\backendMoviles\\foro\\Utilitarios\\Utilitarios.cs",
+              "RelativeDocumentMoniker": "Utilitarios\\Utilitarios.cs",
+              "ToolTip": "C:\\Users\\marhi\\Desktop\\backendMoviles\\foro\\Utilitarios\\Utilitarios.cs",
+              "RelativeToolTip": "Utilitarios\\Utilitarios.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T01:17:39.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "enumErrores.cs",
+              "DocumentMoniker": "C:\\Users\\marhi\\Desktop\\backendMoviles\\foro\\Core\\Enums\\enumErrores.cs",
+              "RelativeDocumentMoniker": "Core\\Enums\\enumErrores.cs",
+              "ToolTip": "C:\\Users\\marhi\\Desktop\\backendMoviles\\foro\\Core\\Enums\\enumErrores.cs",
+              "RelativeToolTip": "Core\\Enums\\enumErrores.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T01:12:55.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LogUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\marhi\\Desktop\\backendMoviles\\foro\\Logica\\LogUsuario.cs",
+              "RelativeDocumentMoniker": "Logica\\LogUsuario.cs",
+              "ToolTip": "C:\\Users\\marhi\\Desktop\\backendMoviles\\foro\\Logica\\LogUsuario.cs",
+              "RelativeToolTip": "Logica\\LogUsuario.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAQwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T01:07:46.308Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
